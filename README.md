@@ -1,5 +1,10 @@
 # Performance & Career Advocate — V1.0.0-RC1
 
+## [Get the Skill — open Markdown instructions](SKILL.md)
+
+Open the skill file above in an approved AI assistant with authorized access, or copy its complete contents into a new chat. Start with: **Help me prepare my annual performance review.**
+
+
 An AI skill that helps you write your annual self-review. It finds what you did this review period, sizes the impact honestly, checks it against your goals, and drafts your review only after you approve what it found.
 
 [![Watch the 2-minute demo](docs/media/poster-play.png)](docs/media/performance-review-demo.mp4)
